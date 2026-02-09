@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sw_vers:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(swift --version:*)",
+      "WebSearch",
+      "WebFetch(domain:finnhub.io)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(xcodegen generate:*)",
+      "Bash(xcrun simctl boot:*)",
+      "Bash(open:*)",
+      "Bash(xcrun simctl install:*)",
+      "Bash(xcrun simctl launch:*)",
+      "Bash(xcrun xctrace:*)"
+    ]
+  }
+}
